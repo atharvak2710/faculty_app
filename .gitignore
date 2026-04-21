@@ -1,0 +1,4 @@
+server/.env.example
+client/.env
+server/.gitignore
+client/.gitignore
